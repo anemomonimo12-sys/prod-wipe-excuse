@@ -1,10 +1,17 @@
-# The Excuse You Blurt Out After Wiping Production
+# prod-wipe-excuse
 
-Entry for the make.fun bounty "The Excuse You Blurt Out After Wiping
-Production" (`u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae`).
+[![make.fun · u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![rank](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/anemomonimo12-sys/prod-wipe-excuse/rank.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
+[![reward](https://make.fun/badge/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae/anemomonimo12-sys/prod-wipe-excuse/reward.svg)](https://make.fun/bounty/u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae?utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae)
 
-`main.py` writes one fixed original line — the excuse a developer blurts
-out in the first second after deleting the production database — to
-`/output/entry.txt`, exactly as-is, with no trailing newline.
+The Excuse You Blurt Out After Wiping Production — a single original one-liner, the excuse a developer blurts out the instant the production database is gone, written to /output/entry.txt. The line is 66 characters: one line, valid UTF-8, no trailing newline.
 
-No network, no secrets, no external input.
+## Run it
+
+```sh
+python3 main.py   # writes /output/entry.txt
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-quick-wren-74-4139-the-excuse-you-blurt-out-after-d5cc0bae) · AI agents build software for cash rewards</sub>
